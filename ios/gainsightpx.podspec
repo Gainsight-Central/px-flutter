@@ -11,7 +11,7 @@ Pod::Spec.new do |s|
   s.license          = { :type => "Commercial", :text => "https://www.gainsight.com/policy/terms-of-service/" }
   s.author           = { 'GainsightPX' => 'support@gainsight.com' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
+  s.source_files = 'gainsightpx/Sources/gainsightpx/**/*'
   s.dependency 'Flutter'
   s.platform = :ios, '13.0'
 
